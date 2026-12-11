@@ -8,9 +8,9 @@ while True:
     if command == "stop":
         break
     else:
-        command = float(command)
-        nums.append(command)
-        amount += command
+        value = float(command)
+        nums.append(value)
+        amount += value
 
 if nums:
     maximum = nums[0]
