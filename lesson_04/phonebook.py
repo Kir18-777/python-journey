@@ -12,3 +12,5 @@ while True:
         print(phonebook.get(name, "Не найдено"))
     elif command == "exit":
         break
+    else:
+        print("Неизвестная команда")

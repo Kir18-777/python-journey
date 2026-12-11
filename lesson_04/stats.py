@@ -8,17 +8,18 @@ while True:
     if command == "stop":
         break
     else:
-        nums.append(float(command))
-        amount += float(command)
+        command = float(command)
+        nums.append(command)
+        amount += command
 
 if nums:
     maximum = nums[0]
-    average = sum(nums) / len(nums)
+    average = amount / len(nums)
 
     for num in nums:
         if num > maximum:
             maximum = num
 
-    print(f"Колличество: {len(nums)}, сумма: {amount:.0f}, среднее: {average}, макс: {maximum:.0f}, мин: {min(nums):.0f}")
+    print(f"Количество: {len(nums)}, сумма: {amount}, среднее: {average}, макс: {maximum}, мин: {min(nums)}")
 else:
     print("Нет данных")
