@@ -6,3 +6,4 @@ My Python learning journey: exercises and small projects.
 - lesson_01 — variables, types, input/output, f-strings
 - lesson_02 - conditions
 - lesson_03 - loops
+- lesson_04 - lists and dictionaries
