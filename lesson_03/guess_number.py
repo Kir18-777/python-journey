@@ -1,14 +1,15 @@
 # Задача 2
 secret = 42
-attempts = 1
+attempts = 0
+
 while True:
-    n = int(input("Ввелите число: "))
+    attempts += 1
+    n = int(input("Введите число: "))
+
     if n > secret:
         print("Меньше")
-        attempts += 1
     elif n < secret:
         print("Больше")
-        attempts += 1
     else:
-        print(f"Угадал за {attempts} попыток!")
+        print(f"Угадал! Попыток: {attempts}")
         break
