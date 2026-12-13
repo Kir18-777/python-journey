@@ -1,0 +1,26 @@
+# Задача 1
+num_1 = float(input("Первое число: "))
+sign = input("Знак операции: ")
+num_2 = float(input("Второе число: "))
+
+def calculate(a, sign, b):
+    if sign == "+":
+        return a + b
+    elif sign == "-":
+        return a - b
+    elif sign == "*":
+        return a * b
+    elif sign == "/":
+        return a / b
+    else:
+        return None
+
+if sign == "/" and num_2 == 0:
+    print("Ошибка: деление на ноль")
+else:
+    res = calculate(num_1, sign, num_2)
+
+    if res:
+        print(f"Результат: {res:.2f}")
+    else:
+        print("Неизвестная операция")

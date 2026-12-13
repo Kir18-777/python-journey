@@ -7,3 +7,4 @@ My Python learning journey: exercises and small projects.
 - lesson_02 - conditions
 - lesson_03 - loops
 - lesson_04 - lists and dictionaries
+- lesson_05 - functions with parameters
