@@ -13,14 +13,15 @@ def pluralise(n):
         word = "попыток"
     return f"Угадал за {n} {word}!"
 
-while True:
-    attempts += 1
-    n = int(input("Введите число: "))
+if __name__ == "__main__":
+    while True:
+        attempts += 1
+        n = int(input("Введите число: "))
 
-    if n > secret:
-        print("Меньше")
-    elif n < secret:
-        print("Больше")
-    else:
-        print(pluralise(attempts))
-        break
+        if n > secret:
+            print("Меньше")
+        elif n < secret:
+            print("Больше")
+        else:
+            print(pluralise(attempts))
+            break

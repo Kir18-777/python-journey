@@ -1,7 +1,5 @@
 # Задача 3
-attempts = int(input("Кол-во попыток: "))
-
-def pluralise(n):
+def pluralize(n):
     word = ""
 
     if n % 10 == 1 and n % 100 != 11:
@@ -12,4 +10,6 @@ def pluralise(n):
         word = "попыток"
     return f"Угадал за {n} {word}!"
 
-print(pluralise(attempts))
+if __name__ == "__main__":
+    attempts = int(input("Кол-во попыток: "))
+    print(pluralize(attempts))
