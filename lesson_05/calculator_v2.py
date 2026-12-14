@@ -21,7 +21,7 @@ if __name__ == "__main__":
     else:
         res = calculate(num_1, sign, num_2)
 
-        if res:
+        if res is not None:
             print(f"Результат: {res:.2f}")
         else:
             print("Неизвестная операция")

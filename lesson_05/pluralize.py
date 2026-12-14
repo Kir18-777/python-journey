@@ -1,15 +1,11 @@
 # Задача 3
-def pluralize(n):
-    word = ""
-
+def pluralize(n, one, few, many):
     if n % 10 == 1 and n % 100 != 11:
-        word = "попытку"
-    elif n % 10 == 2 and n % 100 != 12 or n % 10 == 3 and n % 100 != 13 or n % 10 == 4 and n % 100 != 14:
-        word = "попытки"
-    else:
-        word = "попыток"
-    return f"Угадал за {n} {word}!"
+        return one
+    elif n % 10 in (2, 3, 4) and n % 100 not in (12, 13, 14):
+        return few
+    return many
 
 if __name__ == "__main__":
     attempts = int(input("Кол-во попыток: "))
-    print(pluralize(attempts))
+    print(pluralize(attempts, "попытку", "попытки", "попыток"))

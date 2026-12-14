@@ -1,17 +1,8 @@
 # Задача 3
+from pluralize import pluralize
+
 secret = 42
 attempts = 0
-
-def pluralise(n):
-    word = ""
-
-    if n % 10 == 1 and n % 100 != 11:
-        word = "попытку"
-    elif n % 10 == 2 and n % 100 != 12 or n % 10 == 3 and n % 100 != 13 or n % 10 == 4 and n % 100 != 14:
-        word = "попытки"
-    else:
-        word = "попыток"
-    return f"Угадал за {n} {word}!"
 
 if __name__ == "__main__":
     while True:
@@ -23,5 +14,6 @@ if __name__ == "__main__":
         elif n < secret:
             print("Больше")
         else:
-            print(pluralise(attempts))
+            word = pluralize(attempts, "попытку", "попытки", "попыток")
+            print(f"Угадал за {attempts} {word}!")
             break
